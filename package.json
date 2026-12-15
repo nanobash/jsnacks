@@ -1,0 +1,26 @@
+{
+  "name": "jsnacks",
+  "version": "1.0.0",
+  "description": "Bite-sized JavaScript functions for arrays, objects, strings and numbers",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "keywords": [
+    "utilities",
+    "functional",
+    "arrays",
+    "objects",
+    "strings",
+    "math"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nanobash/jsnacks.git"
+  },
+  "author": "Tornike Nanobashvili",
+  "license": "MIT",
+  "private": true
+}
