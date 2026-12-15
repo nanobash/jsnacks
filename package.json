@@ -5,6 +5,7 @@
   "type": "module",
   "exports": "./src/index.js",
   "files": [
+    "dist",
     "src"
   ],
   "sideEffects": false,
@@ -12,6 +13,7 @@
     "node": ">=22.12"
   },
   "scripts": {
+    "build": "node scripts/build.js",
     "test": "node --test \"test/**/*.test.js\""
   },
   "keywords": [
@@ -28,5 +30,8 @@
   },
   "author": "Tornike Nanobashvili",
   "license": "MIT",
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
 }
