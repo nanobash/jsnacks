@@ -1,6 +1,6 @@
 {
   "name": "jsnacks",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Bite-sized JavaScript functions for arrays, objects, strings and numbers",
   "type": "module",
   "exports": "./src/index.js",
